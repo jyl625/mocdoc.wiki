@@ -16,7 +16,7 @@ MocDoc, a ZocDoc clone, is a web application that helps patients find healthcare
   * Users can view the provider's about page
   * Users can view a list of insurances accepted by the provider
   * Logged in users can make an appointment with the provider
-  * Logged in users can cancel their appointment
+  * Logged in users with appointments can cancel their appointment
 
 ### 4. Provider Review/Ratings
   * Users can view reviews/ratings from the provider's page
