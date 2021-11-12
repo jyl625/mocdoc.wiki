@@ -17,12 +17,12 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| npi | integer | not null |
+| npi | integer | not null, indexed, unique |
 | first_name | string | not null |
 | last_name | string | not null |
 | degree | string |   |
 | education | string |   |
-| address | integer |   |
+| address | string |   |
 
 ## `appointments`
 | column name | data type | details |
