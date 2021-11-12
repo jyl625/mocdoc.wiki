@@ -6,6 +6,6 @@ Welcome to the MocDoc wiki!
 
 * [MVP List](https://github.com/jyl625/mocdoc/wiki/MVP-List)
 * [Database Schema](https://github.com/jyl625/mocdoc/wiki/Database-Schema)
-* [Sample State]()
+* [Sample State](https://github.com/jyl625/mocdoc/wiki/Sample-State)
 * [Frontend Routes and Components]()
 * [Backend Routes]()
