@@ -47,6 +47,12 @@
 | id | integer |   |
 | specialty_name | string |   |
 
+## `doctors-specialties`
+| column name | data type | details |
+|---|---|---|
+| id | integer |   |
+| doctor_id | integer |   |
+| specialty_id | integer |   |
 
 ## `insurances`
 | column name | data type | details |
@@ -54,3 +60,10 @@
 | id | integer |   |
 | carrier | string |   |
 | plan | string |   |
+
+## `doctors-specialties`
+| column name | data type | details |
+|---|---|---|
+| id | integer |   |
+| doctor_id | integer |   |
+| insurance_id | integer |   |
