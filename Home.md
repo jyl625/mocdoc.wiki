@@ -1,0 +1,11 @@
+Welcome to the MocDoc wiki!
+
+# MocDoc Design Documents
+
+[MocDoc Live (TBD)](https://github.com/jyl625/mocdoc)
+
+* [MVP List]()
+* [Database Schema]()
+* [Sample State]()
+* [Frontend Routes and Components]()
+* [Backend Routes]()
