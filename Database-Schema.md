@@ -30,8 +30,8 @@
 | `id` | integer | not null, primary key |
 | `appointment_time` | datetime | not null |
 | `user_id` | integer | not null, foreign key, indexed |
-| `doctor_id` | integer | not null, foreign key, indexed |
-* [`appointment_time`, `doctor_id`] indexed, unique
+| `providers_id` | integer | not null, foreign key, indexed |
+* [`appointment_time`, `providers_id`] indexed, unique
 
 ## `reviews`
 | column name | data type | details |
@@ -49,13 +49,13 @@
 | `id` | integer | not null, primary key |
 | `specialty_name` | string | not null, indexed, unique |
 
-## `doctors-specialties`
+## `providers-specialties`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `doctor_id` | integer | not null, foreign key |
+| `providers_id` | integer | not null, foreign key |
 | `specialty_id` | integer | not null, foreign key |
-* [`doctor_id`, `specialty_id`] indexed, unique
+* [`providers_id`, `specialty_id`] indexed, unique
 
 ## `insurances`
 | column name | data type | details |
@@ -65,10 +65,10 @@
 | `plan` | string | not null |
 * [`carrier`, `plan`] indexed, unique
 
-## `doctors-insurances`
+## `providers-insurances`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `doctor_id` | integer | not null, foreign key |
+| `providers_id` | integer | not null, foreign key |
 | `insurance_id` | integer | not null, foreign key |
-* [`doctor_id`, `insurance_id`] indexed, unique
+* [`providers_id`, `insurance_id`] indexed, unique
