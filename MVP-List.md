@@ -2,8 +2,6 @@
 
 # MVP List
 
-MocDoc, a ZocDoc clone, is a web application that helps patients find healthcare providers, book appointments, and read reviews from other patients. 
-
 ### 1. Hosting on Heroku
 
 ### 2. New user account creation/login
