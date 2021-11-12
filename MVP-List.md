@@ -24,9 +24,10 @@ MocDoc, a ZocDoc clone, is a web application that helps patients find healthcare
 
 ### 5. Search/Filter Providers
   * Users can search/filter providers from the home page
+  * Users can view each provider's availability from the provider search result
 
 ### 6. Map of Providers
-  * Users can view the locations of providers from provider search results
+  * Users can view the locations of providers from the provider search result
   * Users can view the location of the provider from the provider's page
 
 ### 7. Production README
