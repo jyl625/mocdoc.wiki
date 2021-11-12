@@ -2,7 +2,7 @@ Welcome to the MocDoc wiki!
 
 # MocDoc Design Documents
 
-[MocDoc Live (TBD)](https://github.com/jyl625/mocdoc)
+[MocDoc Live (Link TBD)](https://github.com/jyl625/mocdoc)
 
 * [MVP List](https://github.com/jyl625/mocdoc/wiki/MVP-List)
 * [Database Schema](https://github.com/jyl625/mocdoc/wiki/Database-Schema)
