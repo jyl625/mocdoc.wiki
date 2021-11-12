@@ -10,7 +10,7 @@ MocDoc, a ZocDoc clone, is a web application that helps patients find healthcare
   * Users can sign up, log in, and log out
   * Users can use a demo login 
   * Users can visit their user's page
-  * Users can't create reviews or make appointments without logging in
+  * Users can't make appointments without logging in
 
 ### 3. Provider's page and Appointments
   * Users can view the provider's about page
@@ -20,7 +20,7 @@ MocDoc, a ZocDoc clone, is a web application that helps patients find healthcare
 
 ### 4. Provider Review/Ratings
   * Users can view reviews/ratings from the provider's page
-  * Users can create a review of the provider
+  * Users can create a review of the provider after an appointment with the provider
 
 ### 5. Search/Filter Providers
   * Users can search/filter providers from the home page
