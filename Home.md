@@ -4,7 +4,7 @@ Welcome to the MocDoc wiki!
 
 [MocDoc Live (TBD)](https://github.com/jyl625/mocdoc)
 
-* [MVP List]()
+* [MVP List](https://github.com/jyl625/mocdoc/wiki/MVP-List)
 * [Database Schema]()
 * [Sample State]()
 * [Frontend Routes and Components]()
