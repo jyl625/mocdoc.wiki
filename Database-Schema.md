@@ -61,7 +61,7 @@
 | carrier | string |   |
 | plan | string |   |
 
-## `doctors-specialties`
+## `doctors-insurances`
 | column name | data type | details |
 |---|---|---|
 | id | integer |   |
