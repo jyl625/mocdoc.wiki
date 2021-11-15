@@ -24,8 +24,8 @@
         lastName: "Doe",
         degree: "DO",
         education: "Kaiser Permanente Bernard J Tyson School of Medicine",
-        address: "4760 Sunset Blvd, Los Angeles, CA 90027"
-        specialties: [1]
+        address: "4760 Sunset Blvd, Los Angeles, CA 90027",
+        specialties: [1],
         insurances: [1, 2]
       },
     },
