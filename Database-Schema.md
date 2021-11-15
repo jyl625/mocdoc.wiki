@@ -74,9 +74,11 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
+| `hios_id` | integer | not null |
 | `carrier` | string | not null |
+| `plan_id` | string | not null |
 | `plan` | string | not null |
-* [`carrier`, `plan`] indexed, unique
+* [`hios_id`, `plan_id`] indexed, unique
 
 
 ## `providers-insurances`
