@@ -13,7 +13,9 @@
         lastName: "Doe",
         degree: "MD",
         education: "David Geffen School of Medicine at UCLA",
-        address: "757 Westwood Plaza, Los Angeles, CA 90095"
+        address: "757 Westwood Plaza, Los Angeles, CA 90095",
+        specialties: [1, 2],
+        insurances: [1, 2]
       },
       2: {
         id: 2,
@@ -23,39 +25,66 @@
         degree: "DO",
         education: "Kaiser Permanente Bernard J Tyson School of Medicine",
         address: "4760 Sunset Blvd, Los Angeles, CA 90027"
+        specialties: [1]
+        insurances: [1, 2]
       },
     },
     appointments: {
       1: {
         id: 1,
-        appointmentTime: "2021-11-15T21:00:00.000Z",
+        appointmentTime: "2021-11-01T17:00:00.000Z",
         providerId: 1
       },
       2: {
         id: 2,
-        appointmentTime: "2021-11-15T21:30:00.000Z",
+        appointmentTime: "2021-11-01T17:30:00.000Z",
         providerId: 1
       },
       3: {
         id: 3,
-        appointmentTime: "2021-11-15T21:30:00.000Z",
+        appointmentTime: "2021-11-15T17:00:00.000Z",
         providerId: 2
       }
     },
     reviews: {
-
+      1: {
+        id: 1,
+        appointment_id: 1,
+        overallRating: 5,
+        bedsideMannerRating: 5,
+        waitTimeRating: 5,
+        body: "Excellent bedside manner. Did not wait."
+      },
+      2: {
+        id: 2,
+        appointment_id: 2,
+        overallRating: 4,
+        bedsideMannerRating: 5,
+        waitTimeRating: 3,
+        body: "Excellent bedside manner. Average wait time."
+      }
     },
     specialties: {
-
-    },
-    providersSpecialties: {
-
+      1: {
+        id: 1,
+        specialtyName: "Internal Medicine"
+      },
+      2: {
+        id: 2,
+        specialtyName: "Family Practice"
+      }
     },
     insurances: {
-
-    },
-    providersInsurances: {
-
+      1: {
+        id: 1,
+        carrier: "Blue Shield of California",
+        plan: "Silver 70 Trio HMO"
+      },
+      2: {
+        id: 2,
+        carrier: "Blue Shield of California",
+        plan: "Gold 80 PPO"
+      }
     }
   },
   session: {
