@@ -9,18 +9,18 @@
       1: {
         id: 1,
         npi: 1234567890,
-        firstName: Jane,
-        lastName: Doe,
-        degree: MD,
+        firstName: "Jane",
+        lastName: "Doe",
+        degree: "MD",
         education: "David Geffen School of Medicine at UCLA",
         address: "757 Westwood Plaza, Los Angeles, CA 90095"
       },
       2: {
         id: 2,
         npi: 0987654321,
-        firstName: John,
-        lastName: Doe,
-        degree: DO,
+        firstName: "John",
+        lastName: "Doe",
+        degree: "DO",
         education: "Kaiser Permanente Bernard J Tyson School of Medicine",
         address: "4760 Sunset Blvd, Los Angeles, CA 90027"
       },
