@@ -15,6 +15,7 @@
 | `insurance_id` | integer |   |
 * `insurance_id` references `insurances`
 
+
 ## `providers`
 | column name | data type | details |
 |---|---|---|
@@ -25,6 +26,7 @@
 | `degree` | string |   |
 | `education` | string |   |
 | `address` | string |   |
+
 
 ## `appointments`
 | column name | data type | details |
@@ -37,6 +39,7 @@
 * `user_id` references `users`
 * `providers_id` references `providers`
 
+
 ## `reviews`
 | column name | data type | details |
 |---|---|---|
@@ -48,11 +51,13 @@
 | `body` | text | not null |
 * `appointment_id` references `appointments`
 
+
 ## `specialties`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `specialty_name` | string | not null, indexed, unique |
+
 
 ## `providers-specialties`
 | column name | data type | details |
@@ -64,6 +69,7 @@
 * `providers_id` references `providers`
 * `specialty_id` references `specialty`
 
+
 ## `insurances`
 | column name | data type | details |
 |---|---|---|
@@ -71,6 +77,7 @@
 | `carrier` | string | not null |
 | `plan` | string | not null |
 * [`carrier`, `plan`] indexed, unique
+
 
 ## `providers-insurances`
 | column name | data type | details |
