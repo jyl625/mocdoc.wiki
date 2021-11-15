@@ -13,6 +13,7 @@
 | `last_name` | string | not null |
 | `date_of_birth` | date | not null |
 | `insurance_id` | integer |   |
+* `insurance_id` references `insurances`
 
 ## `providers`
 | column name | data type | details |
@@ -33,6 +34,8 @@
 | `user_id` | integer | not null, foreign key, indexed |
 | `providers_id` | integer | not null, foreign key, indexed |
 * [`appointment_time`, `providers_id`] indexed, unique
+* `user_id` references `users`
+* `providers_id` references `providers`
 
 ## `reviews`
 | column name | data type | details |
@@ -43,6 +46,7 @@
 | `bedside_manner_rating` | integer | not null |
 | `wait_time_rating` | integer | not null |
 | `body` | text | not null |
+* `appointment_id` references `appointments`
 
 ## `specialties`
 | column name | data type | details |
@@ -57,6 +61,8 @@
 | `providers_id` | integer | not null, foreign key |
 | `specialty_id` | integer | not null, foreign key |
 * [`providers_id`, `specialty_id`] indexed, unique
+* `providers_id` references `providers`
+* `specialty_id` references `specialty`
 
 ## `insurances`
 | column name | data type | details |
@@ -73,3 +79,5 @@
 | `providers_id` | integer | not null, foreign key |
 | `insurance_id` | integer | not null, foreign key |
 * [`providers_id`, `insurance_id`] indexed, unique
+* `providers_id` references `providers`
+* `insurance_id` references `insurances`
