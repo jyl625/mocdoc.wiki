@@ -49,7 +49,7 @@
     reviews: {
       1: {
         id: 1,
-        appointment_id: 1,
+        appointmentId: 1,
         overallRating: 5,
         bedsideMannerRating: 5,
         waitTimeRating: 5,
@@ -57,7 +57,7 @@
       },
       2: {
         id: 2,
-        appointment_id: 2,
+        appointmentId: 2,
         overallRating: 4,
         bedsideMannerRating: 5,
         waitTimeRating: 3,
