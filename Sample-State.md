@@ -77,12 +77,16 @@
     insurances: {
       1: {
         id: 1,
+        hios_id: 80046,
         carrier: "Blue Shield of California",
+        plan_id: "70285CA8060001",
         plan: "Silver 70 Trio HMO"
       },
       2: {
         id: 2,
+        hios_id: 80046,
         carrier: "Blue Shield of California",
+        plan_id: "70285CA1270001",
         plan: "Gold 80 PPO"
       }
     }
