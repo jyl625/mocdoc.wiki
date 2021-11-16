@@ -2,4 +2,36 @@
 
 # Frontend Routes and Components
 
-Coming soon...
+* `/`
+  * `DoctorSearchForm`
+* `/search`
+  * `DoctorSearchForm`
+  * `DoctorIndex`
+    * `DoctorIndexItem`
+* `/signup`
+  * `SignUpForm`
+* `/patient`
+  * `DoctorSearchForm`
+  * `PatientProfile`
+  * `InsuranceShow`
+  * `AppointmentIndex`
+    * `AppointmentIndexItem`
+* `/doctor/:doctorId`
+  * `DoctorShow`
+    * `DoctorProfile`
+    * `SpecialtyIndex`
+      * `SpecialtyIndexItem`
+    * `InsuranceIndex`
+      * `InsuranceIndexItem`
+  * `AppointmentIndex`
+    * `AppointmentIndexItem`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+* `/booking/new`
+  * `BookingForm`
+* `/booking/:appointmentId/edit`
+  * `BookingForm`
+* `/review/:reviewId`
+  * `ReviewForm`
+* `/review/:reviewId/edit`
+  * `ReviewForm`
