@@ -23,10 +23,10 @@
       * `SpecialtyIndexItem`
     * `InsuranceIndex`
       * `InsuranceIndexItem`
-  * `AppointmentIndex`
-    * `AppointmentIndexItem`
-  * `ReviewIndex`
-    * `ReviewIndexItem`
+    * `AppointmentIndex`
+      * `AppointmentIndexItem`
+    * `ReviewIndex`
+      * `ReviewIndexItem`
 * `/booking/new`
   * `BookingForm`
 * `/booking/:appointmentId/edit`
