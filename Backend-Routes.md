@@ -30,7 +30,7 @@
 * `POST /api/reviews` - create a review
 * `PATCH /api/reviews/:id` - edit a review 
 * `DELETE /api/reviews/:id` - delete a review
-Note: `reviews` does not include a `GET` route because reviews will be rendered as part of  `api/providers/show.json.jbuilder` view.
+  * Note: `reviews` does not include a `GET` route because reviews will be rendered as part of  `api/providers/show.json.jbuilder` view.
 
 `specialties`
 * `GET /api/specialties` - returns specialties
