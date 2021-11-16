@@ -12,10 +12,11 @@
   * `SignUpForm`
 * `/patient`
   * `DoctorSearchForm`
-  * `PatientProfile`
-  * `InsuranceShow`
-  * `AppointmentIndex`
-    * `AppointmentIndexItem`
+  * `PatientShow`
+    * `PatientProfile`
+    * `InsuranceShow`
+    * `AppointmentIndex`
+      * `AppointmentIndexItem`
 * `/doctor/:doctorId`
   * `DoctorShow`
     * `DoctorProfile`
