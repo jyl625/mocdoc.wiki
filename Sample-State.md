@@ -14,6 +14,7 @@
         degree: "MD",
         education: "David Geffen School of Medicine at UCLA",
         address: "757 Westwood Plaza, Los Angeles, CA 90095",
+        appointments: [1, 2],
         specialties: [1, 2],
         insurances: [1, 2]
       },
@@ -25,6 +26,7 @@
         degree: "DO",
         education: "Kaiser Permanente Bernard J Tyson School of Medicine",
         address: "4760 Sunset Blvd, Los Angeles, CA 90027",
+        appointments: [3],
         specialties: [1],
         insurances: [1, 2]
       },
