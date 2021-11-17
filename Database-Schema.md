@@ -16,6 +16,7 @@
 * `insurance_id` references `insurances`
 * `has_many appointments`
 * `belongs_to insurance`
+* `has_many reviews`
 
 ## `providers`
 | column name | data type | details |
@@ -57,13 +58,14 @@
 | `body` | text | not null |
 * `appointment_id` references `appointments`
 * `belongs_to appointment`
+* `has_one user`
 
 ## `specialties`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `specialty_name` | string | not null, indexed, unique |
-* `belongs_to provider`
+* `has_many providers`
 
 ## `providers-specialties`
 | column name | data type | details |
