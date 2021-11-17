@@ -21,6 +21,7 @@
 * `GET /api/providers/:id` - returns a provider with the provider's appointments, reviews, specialties, and insurances.
 
 `appointments`
+* `GET /api/users/user_id/appointment/:id` - returns user's appointments
 * `GET /api/appointments/:id` - returns an appointment
 * `POST /api/appointments` - make an appointment
 * `PATCH /api/appointments/:id` - edit an appointment 
