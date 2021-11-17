@@ -9,7 +9,7 @@
 
 `users`
 * `POST /api/users` - sign up
-* `GET /api/users/:id` - returns a user
+* `GET /api/users/:id` - returns a user with user's appointments, insurance, and past reviews
 
 `session`
 * `POST /api/session` - log in
@@ -21,7 +21,6 @@
 * `GET /api/providers/:id` - returns a provider with the provider's appointments, reviews, specialties, and insurances.
 
 `appointments`
-* `GET /api/users/user_id/appointments` - returns user's appointments
 * `GET /api/appointments/:id` - returns an appointment
 * `POST /api/appointments` - make an appointment
 * `PATCH /api/appointments/:id` - edit an appointment 
