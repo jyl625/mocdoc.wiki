@@ -3,16 +3,20 @@
 # Frontend Routes and Components
 
 * `/`
+  * `navBar`
   * `DoctorSearchForm`
 * `/search`
-  * `DoctorSearchForm`
+  * `navBar`
+    * `DoctorSearchForm`
   * `DoctorIndex`
     * `DoctorIndexItem`
       * `AvailabilityIndex`
         * `AvailabilityIndexItem`
 * `/signup`
+  * `navBar`
   * `SignUpForm`
 * `/patient`
+  * `navBar`
   * `DoctorSearchForm`
   * `PatientShow`
     * `PatientProfile`
@@ -20,6 +24,7 @@
     * `AppointmentIndex`
       * `AppointmentIndexItem`
 * `/doctor/:doctorId`
+  * `navBar`
   * `DoctorShow`
     * `DoctorProfile`
     * `SpecialtyIndex`
@@ -32,10 +37,14 @@
     * `ReviewIndex`
       * `ReviewIndexItem`
 * `/booking/new`
+  * `navBar`
   * `BookingForm`
 * `/booking/:appointmentId/edit`
+  * `navBar`
   * `BookingForm`
 * `/review/:reviewId`
+  * `navBar`
   * `ReviewForm`
 * `/review/:reviewId/edit`
+  * `navBar`
   * `ReviewForm`
