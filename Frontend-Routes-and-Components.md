@@ -8,6 +8,8 @@
   * `DoctorSearchForm`
   * `DoctorIndex`
     * `DoctorIndexItem`
+      * `AvailabilityIndex`
+        * `AvailabilityIndexItem`
 * `/signup`
   * `SignUpForm`
 * `/patient`
@@ -24,8 +26,8 @@
       * `SpecialtyIndexItem`
     * `InsuranceIndex`
       * `InsuranceIndexItem`
-    * `AppointmentIndex`
-      * `AppointmentIndexItem`
+    * `AvailabilityIndex`
+      * `AvailabilityIndexItem`
     * `ReviewIndex`
       * `ReviewIndexItem`
 * `/booking/new`
