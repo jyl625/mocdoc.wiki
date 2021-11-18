@@ -9,7 +9,6 @@
       1: {
         id: 1,
         email: "email@email.com",
-        sessionToken: "$2a$12$TXdpy35UmLPJtrkzbDsaSe/csv5qLRrtGZfad5lwxhrKaD2rK9m22",
         firstName: "John",
         lastName: "Doe",
         dateOfBirth: "2000-01-01",
