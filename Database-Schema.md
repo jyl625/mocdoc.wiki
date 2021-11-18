@@ -16,7 +16,7 @@
 * `insurance_id` references `insurances`
 * `has_many appointments`
 * `belongs_to insurance`
-* `has_many reviews`
+* `has_many reviews` `through appointments`
 
 ## `providers`
 | column name | data type | details |
@@ -29,9 +29,9 @@
 | `education` | string |   |
 | `address` | string |   |
 * `has_many appointments`
-* `has_many reviews`
-* `has_many specialties`
-* `has_many insurances`
+* `has_many reviews` `through appointments`
+* `has_many specialties` `through providers_specialties`
+* `has_many insurances` `through providers_insurances`
 
 ## `appointments`
 | column name | data type | details |
@@ -58,16 +58,16 @@
 | `body` | text | not null |
 * `appointment_id` references `appointments`
 * `belongs_to appointment`
-* `has_one user`
+* `has_one user` `through appointments`
 
 ## `specialties`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `specialty_name` | string | not null, indexed, unique |
-* `has_many providers`
+* `has_many providers` `through providers_specialties`
 
-## `providers-specialties`
+## `providers_specialties`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
@@ -87,9 +87,9 @@
 | `plan_id` | string | not null |
 | `plan` | string | not null |
 * [`hios_id`, `plan_id`] indexed, unique
-* `has_many providers`
+* `has_many providers` `through providers_insurances`
 
-## `providers-insurances`
+## `providers_insurances`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
