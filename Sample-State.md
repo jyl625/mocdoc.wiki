@@ -5,6 +5,19 @@
 ```js
 {
   entities: {
+    users: {
+      1: {
+        id: 1,
+        email: "email@email.com",
+        sessionToken: "$2a$12$TXdpy35UmLPJtrkzbDsaSe/csv5qLRrtGZfad5lwxhrKaD2rK9m22",
+        firstName: "John",
+        lastName: "Doe",
+        dateOfBirth: "2000-01-01",
+        insuranceId: 1,
+        appointments: [1, 3],
+        reviews: [1] 
+      }
+    },
     providers: {
       1: {
         id: 1,
@@ -22,7 +35,7 @@
         id: 2,
         npi: 0987654321,
         firstName: "John",
-        lastName: "Doe",
+        lastName: "Dorian",
         degree: "DO",
         education: "Kaiser Permanente Bernard J Tyson School of Medicine",
         address: "4760 Sunset Blvd, Los Angeles, CA 90027",
@@ -79,16 +92,16 @@
     insurances: {
       1: {
         id: 1,
-        hios_id: 80046,
+        hiosId: 80046,
         carrier: "Blue Shield of California",
-        plan_id: "70285CA8060001",
+        planId: "70285CA8060001",
         plan: "Silver 70 Trio HMO"
       },
       2: {
         id: 2,
-        hios_id: 80046,
+        hiosId: 80046,
         carrier: "Blue Shield of California",
-        plan_id: "70285CA1270001",
+        planId: "70285CA1270001",
         plan: "Gold 80 PPO"
       }
     }
