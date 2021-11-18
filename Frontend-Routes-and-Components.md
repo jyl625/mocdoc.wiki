@@ -26,8 +26,9 @@
       * `SpecialtyIndexItem`
     * `InsuranceIndex`
       * `InsuranceIndexItem`
-    * `AvailabilityIndex`
-      * `AvailabilityIndexItem`
+    * `BookingForm`
+      * `AvailabilityIndex`
+        * `AvailabilityIndexItem`
     * `ReviewIndex`
       * `ReviewIndexItem`
 * `/booking/new`
