@@ -113,7 +113,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     signUpForm: ["Please type a name.", "Oops! Try a valid date.", "Please enter a valid email"]
   } 
 }
