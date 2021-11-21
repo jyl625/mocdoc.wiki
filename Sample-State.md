@@ -106,7 +106,7 @@
     }
   },
   session: {
-    currentUser: 1
+    currentUserId: 1
   },
   ui: {
     modal: true/false,
