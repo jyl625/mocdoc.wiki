@@ -4,7 +4,7 @@ Welcome to the MocDoc wiki!
 
 MocDoc, a ZocDoc clone, is a web application that helps patients find healthcare providers, book appointments, and read reviews from other patients. 
 
-[MocDoc Live (Link TBD)](https://github.com/jyl625/mocdoc/wiki)
+[MocDoc Live](https://mocdoc.herokuapp.com/)
 
 * [MVP List](https://github.com/jyl625/mocdoc/wiki/MVP-List)
 * [Database Schema](https://github.com/jyl625/mocdoc/wiki/Database-Schema)
