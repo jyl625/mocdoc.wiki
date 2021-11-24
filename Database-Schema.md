@@ -34,8 +34,8 @@
 | `longitude` | float |   |
 * `has_many appointments`
 * `has_many reviews` `through appointments`
-* `has_many specialties` `through providers_specialties`
-* `has_many insurances` `through providers_insurances`
+* `has_many specialties` `through provider_specialties`
+* `has_many insurances` `through provider_insurances`
 
 ## `appointments`
 | column name | data type | details |
@@ -70,17 +70,17 @@
 | `id` | integer | not null, primary key |
 | `specialty_code` | string | not null, indexed, unique |
 | `specialty_name` | string | not null|
-* `has_many providers` `through providers_specialties`
+* `has_many providers` `through provider_specialties`
 
-## `providers_specialties`
+## `provider_specialties`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `providers_id` | integer | not null, foreign key |
-| `specialty_id` | integer | not null, foreign key |
-* [`providers_id`, `specialty_id`] indexed, unique
-* `providers_id` references `providers`
-* `specialty_id` references `specialty`
+| `npi` | integer | not null, foreign key, indexed |
+| `specialty_code` | integer | not null, foreign key |
+* [`npi`, `specialty_code`] indexed, unique
+* `npi` references `providers`
+* `specialty_code` references `specialty`
 
 
 ## `insurances`
@@ -92,14 +92,14 @@
 | `plan_id` | string | not null |
 | `plan` | string | not null |
 * [`hios_id`, `plan_id`] indexed, unique
-* `has_many providers` `through providers_insurances`
+* `has_many providers` `through provider_insurances`
 
-## `providers_insurances`
+## `provider_insurances`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `providers_id` | integer | not null, foreign key |
-| `insurance_id` | integer | not null, foreign key |
-* [`providers_id`, `insurance_id`] indexed, unique
-* `providers_id` references `providers`
-* `insurance_id` references `insurances`
+| `npi` | integer | not null, foreign key, indexed |
+| `plan_id` | integer | not null, foreign key, indexed |
+* [`npi`, `plan_id`] indexed, unique
+* `npi` references `providers`
+* `plan_id` references `insurances`
