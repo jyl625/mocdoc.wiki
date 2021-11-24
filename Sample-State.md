@@ -9,10 +9,10 @@
       1: {
         id: 1,
         email: "email@email.com",
-        firstName: "John",
-        lastName: "Doe",
-        dateOfBirth: "2000-01-01",
-        insuranceId: 1,
+        first_name: "John",
+        last_name: "Doe",
+        date_of_birth: "2000-01-01",
+        insurance_id: 1,
         appointments: [1, 3],
         reviews: [1] 
       }
@@ -21,8 +21,8 @@
       1: {
         id: 1,
         npi: 1234567890,
-        firstName: "Jane",
-        lastName: "Doe",
+        first_name: "Jane",
+        last_name: "Doe",
         degree: "MD",
         education: "David Geffen School of Medicine at UCLA",
         address: "757 Westwood Plaza, Los Angeles, CA 90095",
@@ -33,8 +33,8 @@
       2: {
         id: 2,
         npi: 0987654321,
-        firstName: "John",
-        lastName: "Dorian",
+        first_name: "John",
+        last_name: "Dorian",
         degree: "DO",
         education: "Kaiser Permanente Bernard J Tyson School of Medicine",
         address: "4760 Sunset Blvd, Los Angeles, CA 90027",
@@ -46,61 +46,61 @@
     appointments: {
       1: {
         id: 1,
-        appointmentTime: "2021-11-01T17:00:00.000Z",
-        providerId: 1
+        appointment_time: "2021-11-01T17:00:00.000Z",
+        provider_id: 1
       },
       2: {
         id: 2,
-        appointmentTime: "2021-11-01T17:30:00.000Z",
-        providerId: 1
+        appointment_time: "2021-11-01T17:30:00.000Z",
+        provider_id: 1
       },
       3: {
         id: 3,
-        appointmentTime: "2021-11-15T17:00:00.000Z",
+        appointment_time: "2021-11-15T17:00:00.000Z",
         providerId: 2
       }
     },
     reviews: {
       1: {
         id: 1,
-        appointmentId: 1,
-        overallRating: 5,
-        bedsideMannerRating: 5,
-        waitTimeRating: 5,
+        appointment_id: 1,
+        overall_rating: 5,
+        bedside_manner_rating: 5,
+        wait_time_rating: 5,
         body: "Excellent bedside manner. Did not wait."
       },
       2: {
         id: 2,
-        appointmentId: 2,
-        overallRating: 4,
-        bedsideMannerRating: 5,
-        waitTimeRating: 3,
+        appointment_id: 2,
+        overall_rating: 4,
+        bedside_manner_rating: 5,
+        wait_time_rating: 3,
         body: "Excellent bedside manner. Average wait time."
       }
     },
     specialties: {
       1: {
         id: 1,
-        specialtyName: "Internal Medicine"
+        specialty_name: "Internal Medicine"
       },
       2: {
         id: 2,
-        specialtyName: "Family Practice"
+        specialty_name: "Family Practice"
       }
     },
     insurances: {
       1: {
         id: 1,
-        hiosId: 80046,
+        hios_id: 80046,
         carrier: "Blue Shield of California",
-        planId: "70285CA8060001",
+        plan_id: "70285CA8060001",
         plan: "Silver 70 Trio HMO"
       },
       2: {
         id: 2,
-        hiosId: 80046,
+        hios_id: 80046,
         carrier: "Blue Shield of California",
-        planId: "70285CA1270001",
+        plan_id: "70285CA1270001",
         plan: "Gold 80 PPO"
       }
     }
