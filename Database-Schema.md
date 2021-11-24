@@ -86,7 +86,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `hios_id` | integer | not null |
+| `hios_id` | string | not null |
 | `carrier` | string | not null |
 | `plan_id` | string | not null |
 | `plan` | string | not null |
