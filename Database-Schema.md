@@ -68,7 +68,8 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `specialty_name` | string | not null, indexed, unique |
+| `specialty_code` | string | not null, indexed, unique |
+| `specialty_name` | string | not null|
 * `has_many providers` `through providers_specialties`
 
 ## `providers_specialties`
