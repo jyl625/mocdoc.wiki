@@ -22,12 +22,16 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `npi` | integer | not null, indexed, unique |
-| `first_name` | string | not null |
-| `last_name` | string | not null |
-| `degree` | string |   |
-| `education` | string |   |
-| `address` | string |   |
+| `npi` | string | not null, indexed, unique |
+| `name` | string | not null |
+| `provider_type` | string |   |
+| `address_1` | string |   |
+| `address_2` | string |   |
+| `city` | string |   |
+| `state` | string |   |
+| `zip_code` | string |   |
+| `latitude` | float |   |
+| `longitude` | float |   |
 * `has_many appointments`
 * `has_many reviews` `through appointments`
 * `has_many specialties` `through providers_specialties`
